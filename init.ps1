@@ -8,6 +8,7 @@ Get-appxpackage -allusers *WindowsFeedbackHub* | Remove-AppxPackage
 Get-appxpackage -allusers *xbox* | Remove-AppxPackage
 Get-appxpackage -allusers *store* | Remove-AppxPackage
 Get-appxpackage -allusers *groove* | Remove-AppxPackage
+Get-appxpackage -allusers *YourPhone* | Remove-AppxPackage
 
 Set-Executionpolicy -Scope CurrentUser -ExecutionPolicy Bypass
 [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
